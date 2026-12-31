@@ -1,0 +1,10 @@
+{
+  "name": "conference-scheduler-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dependency-free conference scheduling challenge implementation",
+  "scripts": {
+    "test": "node --test",
+    "schedule": "node src/cli.js"
+  }
+}
